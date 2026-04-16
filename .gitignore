@@ -1,0 +1,13 @@
+# Ignorer tout par défaut
+*
+
+# Autoriser les dossiers et fichiers à versionner
+!agents/
+!agents/**
+!rules/
+!rules/**
+!skills/
+!skills/**
+!CLAUDE.md
+!README.md
+!.gitignore
